@@ -86,6 +86,55 @@ export async function parseTimetableDocx(buf: Buffer): Promise<ParsedTimetableEn
   return out;
 }
 
+export type LongScoreRow = {
+  matricNo: string;
+  name?: string;
+  semester: "FIRST" | "SECOND";
+  sessionName: string; // e.g. "2011/2012"
+  level: number;
+  courseCode: string;
+  score: number;
+  isCore: boolean;
+};
+
+/**
+ * Parse the RCM long-format score sheet (one row per student/course/score):
+ * matric_no, [name], semester (1|2), academic_session, registration_level,
+ * course_code, score, status (C|E). Works for .xlsx and .csv exports.
+ */
+export function parseLongScoreSheet(buf: Buffer): LongScoreRow[] {
+  const wb = XLSX.read(buf, { type: "buffer" });
+  const sheet = wb.Sheets[wb.SheetNames[0]];
+  const rows = XLSX.utils.sheet_to_json<Record<string, unknown>>(sheet, { defval: "" });
+  const out: LongScoreRow[] = [];
+  for (const row of rows) {
+    const get = (...names: string[]) => {
+      const k = Object.keys(row).find((k) =>
+        names.some((n) => k.toLowerCase().replace(/[\s_]/g, "") === n)
+      );
+      return k != null ? row[k] : undefined;
+    };
+    const matricNo = String(get("matricno", "matric", "regno") ?? "").trim();
+    const courseCode = String(get("coursecode", "course") ?? "").trim().toUpperCase();
+    const score = Number(get("score", "total", "mark"));
+    const sessionName = String(get("academicsession", "session") ?? "").trim();
+    if (!matricNo || !courseCode || !sessionName || !Number.isFinite(score)) continue;
+    const semRaw = String(get("semester", "sem") ?? "1").trim();
+    const name = String(get("name", "studentname", "nameofstudent") ?? "").trim();
+    out.push({
+      matricNo,
+      name: name || undefined,
+      semester: semRaw === "2" || /second/i.test(semRaw) ? "SECOND" : "FIRST",
+      sessionName,
+      level: Number(get("registrationlevel", "level")) || 100,
+      courseCode: courseCode.replace(/\s+/g, " "),
+      score,
+      isCore: !/^e/i.test(String(get("status") ?? "C")),
+    });
+  }
+  return out;
+}
+
 export type ParsedScoreRow = {
   matricNo: string;
   name?: string;

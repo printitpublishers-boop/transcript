@@ -48,8 +48,19 @@ Encoded in `src/lib/progression.ts`, driven by each programme's curriculum (cour
 - ✅ Claude-powered results analysis & report generation
 - ✅ Admission→Graduation→Certification automation with audit trail
 
+### Phase 1.5 — Real RCM data (done)
+- ✅ Full RCM curriculum loaded: all 5 programmes / 7 curricula / 427 courses parsed from
+  `RCM_All_Programmes_Curriculum.docx` (`scripts/parse-curriculum.ts` → `prisma/rcm-curriculum.json`)
+- ✅ Long-format score-sheet importer matching the real RCM sheet
+  (31,554 rows → 769 students, 16 sessions; idempotent re-import) — Results page + `scripts/import-real-scores.ts`
+- ✅ Grading & classification aligned with the legacy RCM/RUN transcript engine
+  (A≥70 … E≥40; First Class ≥4.50 … Pass ≥1.00)
+- ✅ Legacy GradeVerse assets preserved in `docs/source-files/`, rebranded Campus Hub
+
 ### Phase 2 — Pilot-ready (next 4–6 weeks)
-- Import the real GradeVerse/RCM assets (score sheets, timetable files) and tune the parsers against them
+- Dual-award transcript presets (RUN copy: semesters 1–2 only; RCM copy: all semesters), as in the legacy engine
+- Remita payment integration + Google Form/Sheet sync + admin vetting email (see `docs/source-files/Campus_Hub_Legacy_Deployment_Guide.md`)
+- Timetable upload tuning against RCM's real timetable files
 - PostgreSQL + row-level security; nightly backups; per-institution subdomains (rcm.campushub.app)
 - Payment gateway (Paystack/Flutterwave) → auto-receipt on webhook
 - PDF file uploads to object storage (S3/R2) for the e-Library

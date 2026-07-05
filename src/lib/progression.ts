@@ -42,7 +42,9 @@ export async function runProgression(
       continue;
     }
 
-    const finalLevel = s.programme.durationYears * 100;
+    // Final level = highest level in the programme's curriculum (PGD spans
+    // 700–800, Advanced Diploma 300–400, B.A 100–400, ...).
+    const finalLevel = Math.max(...s.programme.courses.map((c) => c.level), s.level);
     const passedCourseIds = new Set(
       graded.filter((e) => (e.gradePoint ?? 0) > 0).map((e) => e.courseId)
     );

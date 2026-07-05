@@ -9,12 +9,14 @@ export function gradeOf(total: number): { grade: string; point: number } {
   return { grade: "F", point: 0 };
 }
 
+// Classification thresholds mirror the RCM/RUN transcript engine.
 export function classOfDegree(cgpa: number): string {
-  if (cgpa >= 4.5) return "First Class Honours";
-  if (cgpa >= 3.5) return "Second Class Honours (Upper Division)";
-  if (cgpa >= 2.4) return "Second Class Honours (Lower Division)";
-  if (cgpa >= 1.5) return "Third Class Honours";
-  return "Pass";
+  if (cgpa >= 4.5) return "First Class";
+  if (cgpa >= 3.5) return "Second Class (Honours) Upper Division";
+  if (cgpa >= 2.4) return "Second Class (Honours) Lower Division";
+  if (cgpa >= 1.5) return "Third Class";
+  if (cgpa >= 1.0) return "Pass";
+  return "Fail";
 }
 
 export type GradedEnrollment = {

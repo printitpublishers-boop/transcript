@@ -103,14 +103,17 @@ model Course {
   code          String
   title         String
   creditUnits   Int
-  level         Int // 100, 200, ...
+  level         Int // 100, 200, ... (700/800 for PGD)
   semester      String
-  isCore        Boolean @default(true) // core courses must be passed to graduate
+  isCore        Boolean @default(true) // core (Compulsory) courses must be passed to graduate
+  // Dual-award curricula run parallel tracks (e.g. PGD: RUN + RCM;
+  // B.A: BMAS + CCMAS). Codes may repeat across programmes and tracks.
+  track         String  @default("GEN")
   lecturerName  String?
 
   enrollments Enrollment[]
 
-  @@unique([institutionId, code])
+  @@unique([institutionId, programmeId, track, code])
   @@index([institutionId, programmeId, level, semester])
 }
 

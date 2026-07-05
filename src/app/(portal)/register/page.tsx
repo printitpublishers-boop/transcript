@@ -23,7 +23,11 @@ export default async function RegisterPage({
     include: { entries: true, programme: true },
   });
   const courses = await db.course.findMany();
-  const byCode = new Map(courses.map((c) => [c.code.replace(/\s+/g, ""), c]));
+  // Course codes repeat across programmes/tracks — resolve within the
+  // timetable's programme first, falling back to any programme.
+  const norm = (code: string) => code.toUpperCase().replace(/\s+/g, "");
+  const byCode = new Map(courses.map((c) => [`${c.programmeId}|${norm(c.code)}`, c]));
+  const byCodeAny = new Map(courses.map((c) => [norm(c.code), c]));
 
   const rows: Array<{
     courseCode: string;
@@ -41,7 +45,9 @@ export default async function RegisterPage({
       const key = `${tt.programmeId}|${entry.courseCode}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      const course = byCode.get(entry.courseCode.replace(/\s+/g, ""));
+      const course =
+        byCode.get(`${tt.programmeId}|${norm(entry.courseCode)}`) ??
+        byCodeAny.get(norm(entry.courseCode));
       const [enrolled, graded] = course
         ? await Promise.all([
             db.enrollment.count({ where: { courseId: course.id, sessionId: current.id } }),

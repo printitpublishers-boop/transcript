@@ -2,7 +2,8 @@ import { revalidatePath } from "next/cache";
 import { requireRole, requireSession } from "@/lib/auth";
 import { parseFilters, studentWhere } from "@/lib/filters";
 import { FilterBar } from "@/components/FilterBar";
-import { parseScoreSheetXlsx } from "@/lib/parse-files";
+import { parseLongScoreSheet, parseScoreSheetXlsx } from "@/lib/parse-files";
+import { importLongScoreSheet } from "@/lib/import-scores";
 import { gradeOf } from "@/lib/grading";
 
 async function importScores(formData: FormData) {
@@ -40,6 +41,18 @@ async function importScores(formData: FormData) {
   revalidatePath("/results");
 }
 
+async function importHistory(formData: FormData) {
+  "use server";
+  const { session, db } = await requireRole(["ADMIN"]);
+  const programmeId = String(formData.get("programmeId"));
+  const file = formData.get("file") as File | null;
+  if (!file || !programmeId) return;
+  const rows = parseLongScoreSheet(Buffer.from(await file.arrayBuffer()));
+  await importLongScoreSheet(db, session.institutionId, programmeId, rows, session.name);
+  revalidatePath("/results");
+  revalidatePath("/students");
+}
+
 export default async function ResultsPage({
   searchParams,
 }: {
@@ -72,9 +85,34 @@ export default async function ResultsPage({
     <div>
       <h1>Results</h1>
       <p className="sub">Course scores with automatic grading (A–F, 5-point scale).</p>
+      {session.role === "ADMIN" && (
+        <div className="card no-print">
+          <h2 style={{ marginTop: 0 }}>Import full score history (RCM long format)</h2>
+          <p className="sub">
+            One row per student/course/score: matric_no, semester, academic_session,
+            registration_level, course_code, score, status. Sessions, students and unknown
+            course codes are created automatically; re-importing updates existing scores.
+          </p>
+          <form className="inline" action={importHistory}>
+            <label className="f">
+              Programme (for auto-created students/courses)
+              <select name="programmeId" required>
+                {programmes.map((p) => (
+                  <option key={p.id} value={p.id}>{p.name}</option>
+                ))}
+              </select>
+            </label>
+            <label className="f">
+              Score sheet (.xlsx / .csv)
+              <input type="file" name="file" accept=".xlsx,.xls,.csv" required />
+            </label>
+            <button>Import history</button>
+          </form>
+        </div>
+      )}
       {isStaff && (
         <div className="card no-print">
-          <h2 style={{ marginTop: 0 }}>Import score sheet (Excel)</h2>
+          <h2 style={{ marginTop: 0 }}>Import single-course score sheet (Excel)</h2>
           <p className="sub">
             Upload a lecturer&apos;s score sheet (e.g. the RCM Students Score Sheet format). Columns
             for matric number, CA, exam and total are detected automatically.

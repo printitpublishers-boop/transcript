@@ -10,9 +10,20 @@ Full feature list, phases and pitch plan: see [ROADMAP.md](./ROADMAP.md).
 npm install
 cp .env.example .env          # set AUTH_SECRET; optionally ANTHROPIC_API_KEY
 npx prisma db push            # create the SQLite dev database
-npm run db:seed               # demo data: two isolated institutions (RCM, UNITY)
+npm run db:seed               # RCM (full real curriculum: 5 programmes, 427 courses) + UNITY demo
 npm run dev                   # http://localhost:3000
 ```
+
+To load the full RCM score history (31k rows, creates ~770 students):
+
+```bash
+npx tsx scripts/import-real-scores.ts docs/source-files/RCM_Students_Score_Sheet_For_Transcript.xlsx RCM PGD
+```
+
+The same import is available in the portal (Results → "Import full score history"). Source
+documents (curricula, legacy transcript generator, score-sheet template) live in
+`docs/source-files/` — regenerate the curriculum JSON with
+`npx tsx scripts/parse-curriculum.ts docs/source-files/RCM_All_Programmes_Curriculum.docx`.
 
 Demo logins (password `password123`, works in either institution code `RCM` or `UNITY`):
 
