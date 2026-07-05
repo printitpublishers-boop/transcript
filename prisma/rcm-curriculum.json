@@ -1,0 +1,4272 @@
+[
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 701",
+  "title": "BIBLICAL THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 703",
+  "title": "AFRICAN TRADITIONAL RELIGION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 707",
+  "title": "BIBLICAL HERMENEUTICS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 713",
+  "title": "AFRICAN PENTECOSTAL THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 705",
+  "title": "STUDIES IN OLD TESTAMENT",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 709",
+  "title": "PASTORAL THEOLOGY",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 711",
+  "title": "RESEARCH METHODS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 715",
+  "title": "CLINICAL THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 717",
+  "title": "CHRISTIAN ETHICS",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 719",
+  "title": "BIBLICAL GREEK",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 705",
+  "title": "PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 702",
+  "title": "USE OF ENGLISH",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 711",
+  "title": "LAW IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PDM 703",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "BSM 701",
+  "title": "HOMILETICS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GMC 703",
+  "title": "MEDICINE IN MISSIONS",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 702",
+  "title": "SOCIOLOGY OF RELIGION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 712",
+  "title": "MISSIONS & DISCIPLESHIP",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 706",
+  "title": "CHURCH HISTORY IN WEST AFRICA",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 714",
+  "title": "PUBLIC SPEAKING IN THE ADMINISTRATION OF THE CHURCH",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 716",
+  "title": "CHURCH ADMINISTRATION & MANAGEMENT",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 718",
+  "title": "BIBLICAL HEBREW",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 720",
+  "title": "PHILOSOPHY OF RELIGION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 710",
+  "title": "STUDIES IN THE NEW TESTAMENT",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 722",
+  "title": "PROJECT",
+  "units": 6,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 704",
+  "title": "RCCG LITURGY AND POLITY (HISTORY OF RCCG)",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PAM 701",
+  "title": "PRACTICUM (FIELD WORK)",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 705",
+  "title": "CHURCH PLANTING & CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 701",
+  "title": "FRENCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 703",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 702",
+  "title": "STRATEGY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 701",
+  "title": "(CHRISTIAN) EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 711",
+  "title": "PRINCIPLES OF MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 717",
+  "title": "WORLD MAJOR RELIGIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 714",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 710",
+  "title": "TENT MAKING MINISTRY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 708",
+  "title": "YOUTH EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 704",
+  "title": "INTER-CULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 706",
+  "title": "URBAN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GMC 706",
+  "title": "ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GMC 701",
+  "title": "LIFE ON THE MISSIONS FIELD",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GNS 706",
+  "title": "CHILDREN EVANGELISM",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RUN",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GNS 710",
+  "title": "CHARACTER FORMATION",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 709",
+  "title": "PASTORAL THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 711",
+  "title": "RESEARCH METHODS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 705",
+  "title": "PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 702",
+  "title": "USE OF ENGLISH",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GNS 711",
+  "title": "LAW IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "BSM 701",
+  "title": "HOMILETICS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "GMC 703",
+  "title": "MEDICINE IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 701",
+  "title": "BIBLICAL THEOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 703",
+  "title": "BIBLICAL HERMENEUTICS",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 705",
+  "title": "STUDIES IN OLD TESTAMENT",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 717",
+  "title": "CHRISTIAN ETHICS",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "FIRST",
+  "code": "PRS 719",
+  "title": "BIBLICAL GREEK",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 712",
+  "title": "MISSIONS & DISCIPLESHIP",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 722",
+  "title": "PROJECT",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PAM 701",
+  "title": "PRACTICUM (FIELD WORK)",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 705",
+  "title": "CHURCH PLANTING & CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GMC 701",
+  "title": "LIFE ON THE MISSIONS FIELD",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 701",
+  "title": "FRENCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 703",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 702",
+  "title": "STRATEGY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PDM 701",
+  "title": "EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 712",
+  "title": "RCCG LITURGY AND POLITY (HISTORY OF RCCG)",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "GNS 706",
+  "title": "CHILDREN EVANGELISM",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 706",
+  "title": "CHURCH HISTORY IN WEST AFRICA",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 714",
+  "title": "CHURCH ADMINISTRATION & MANAGEMENT",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 718",
+  "title": "BIBLICAL HEBREW",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 710",
+  "title": "STUDIES IN NT",
+  "units": 3,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 700,
+  "semester": "SECOND",
+  "code": "PRS 720",
+  "title": "PHILOSOPHY OF RELIGION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 717",
+  "title": "WORLD MAJOR RELIGIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 714",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 710",
+  "title": "TENT MAKING MINISTRY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 708",
+  "title": "YOUTH EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 704",
+  "title": "INTER-CULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 706",
+  "title": "URBAN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PDM 711",
+  "title": "PRINCIPLES OF MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GMC 706",
+  "title": "ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "GNS 710",
+  "title": "CHARACTER FORMATION",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PRS 715",
+  "title": "CLINICAL THEOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "PGD",
+  "track": "RCM",
+  "level": 800,
+  "semester": "FIRST",
+  "code": "PRS 707",
+  "title": "SOCIOLOGY OF RELIGION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 101",
+  "title": "INTRDUCTION TO CHURCH ADMINISTRATION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 103",
+  "title": "SOURCE OF CHRISTIANITY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 105",
+  "title": "MISSIONS & DISCIPLESHIP",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 107",
+  "title": "INTRODUCTION TO THE STUDY OF RELIGIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 109",
+  "title": "PHILOSOPHY & SOCIETY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 111",
+  "title": "THE USE OF ENGLISH",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "DRS 113",
+  "title": "ECCLESIOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GNS 106",
+  "title": "PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BSM 101",
+  "title": "HOMILETICS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BDM 117",
+  "title": "EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BDM 114",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GMC 103",
+  "title": "MEDICINE IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GNS 116",
+  "title": "LAW IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 102",
+  "title": "INTRODUCTION TO SOCIAL ANTHROPOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 104",
+  "title": "SOTERIOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 106",
+  "title": "FUNDAMENTALS OF COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 108",
+  "title": "CHURCH ADMIN & MANAGEMENT TECHNIQUES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 110",
+  "title": "CONFLICT MANAGEMENT IN THE CHURCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 112",
+  "title": "PASTORAL THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DRS 114",
+  "title": "CHRISTIAN EDUCATION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GMC 102",
+  "title": "LIFE ON THE MISSIONS FIELD",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 103",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BDM 106",
+  "title": "MISSIONS RESEARCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BDM 108",
+  "title": "STRATEGY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BDM 110",
+  "title": "PRINCIPLES OF MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GNS 113",
+  "title": "FRENCH LANGUAGE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 120",
+  "title": "FRENCH LANGUAGE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "DCM 108",
+  "title": "BDM 108",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 201",
+  "title": "HISTORY OF CHRISTIANITY IN AFRICA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 203",
+  "title": "INTER-RELIGIOUS RELATIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 205",
+  "title": "HERMENEUTICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 207",
+  "title": "INTRODUCTION TO CLINICAL THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 209",
+  "title": "BIBLE INTRODUCTION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 211",
+  "title": "SYSTEMATIC THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "DRS 213",
+  "title": "RESEARCH METHODS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BDM 201",
+  "title": "CHURCH PLANTING/CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GNS 203",
+  "title": "RCCG POLITY AND LITURGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BDM 205",
+  "title": "INTER-CULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GMC 207",
+  "title": "ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "PAM 209",
+  "title": "PRACTICAL ATTACHMENT",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GMC 215",
+  "title": "PROJECT",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 202",
+  "title": "CHRISTIAN ETHICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 204",
+  "title": "INTRODUCTION TO SOCIOLOGY OF RELIGION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 206",
+  "title": "STRATEGIC PLANNING & GOAL SETTING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 208",
+  "title": "ENTERPRENEUSHIP FOR CHURCH ADMINISTRATORS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 210",
+  "title": "THE SYNOPTIC GOSPEL",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "DRS 212",
+  "title": "PROJECT",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 202",
+  "title": "EDUCATION IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 204",
+  "title": "URBAN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GNS 206",
+  "title": "VOCATIONAL STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GMC 208",
+  "title": "CHILDREN EVANGELISM",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 112",
+  "title": "YOUTH EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 212",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 105",
+  "title": "EDUCATION IN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 111",
+  "title": "URBAN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GNS 107",
+  "title": "VOCATIONAL STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "DIP",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BDM 101",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GNS 302",
+  "title": "USE OF ENGLISH",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GNS 309",
+  "title": "PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 322",
+  "title": "EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 313",
+  "title": "TENT-MAKING MINISTRY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 317",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 320",
+  "title": "PASTORAL THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GMC 304",
+  "title": "ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 305",
+  "title": "PRINCIPLES OF MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 304",
+  "title": "EDUCATIONAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "BSM 305",
+  "title": "THEOLOGY OF FAITH",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 311",
+  "title": "LAW IN MISSIONS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "BSM 303",
+  "title": "BIBLE SURVEY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "ADM 319",
+  "title": "BIBLICAL THEOLOGY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 310",
+  "title": "CONFLICT MANAGEMENT",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 301",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 302",
+  "title": "MISSIONS RESEARCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 308",
+  "title": "URBAN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 312",
+  "title": "RESEARCH METHODS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 314",
+  "title": "INTRODUCTION TO GREEK GRAMMAR",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ADM 316",
+  "title": "MISSIONS DISCIPLESHIP",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "BSM 306",
+  "title": "CHRISTIAN COUNSELING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GMC 306",
+  "title": "CHILDREN EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 317",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 308",
+  "title": "CHRISTIAN EDUCATION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 310",
+  "title": "CHARACTER FORMATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 312",
+  "title": "RCCG POLITY & LITURGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "PAM 303",
+  "title": "PRACTICUM (FIELDWORK)",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "GMC 301",
+  "title": "LIFE ON THE MISSION FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BSM 301",
+  "title": "HOMILETICS",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 303",
+  "title": "STRATEGY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "GMC 305",
+  "title": "MEDICINE IN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 307",
+  "title": "CHURCH PLANTING & CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 306",
+  "title": "INTERCULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 324",
+  "title": "PROJECT (THESIS)",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "GNS 304",
+  "title": "FRENCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 318",
+  "title": "CHURCH ADMINISTRATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 323",
+  "title": "WORLD MAJOR RELIGIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 321",
+  "title": "BIBLICAL HERMENEUTICS",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 309",
+  "title": "INTER-RELIGIOUS RELATION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "ADIP",
+  "track": "GEN",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "ADM 315",
+  "title": "HISTORY OF CHRISTIANITY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CGS 105",
+  "title": "PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BSM 108",
+  "title": "HOMILETICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CGS 101",
+  "title": "ENGLISH LANGUAGE I",
+  "units": 5,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GMC 107",
+  "title": "LIFE ON THE MISSION FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CCM 101",
+  "title": "EVANGELIM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CCM 103",
+  "title": "CHRISTIAN FOUNDATION",
+  "units": 5,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BSM 104",
+  "title": "BASIC DOCTRINE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CCM 102",
+  "title": "CHURCH PLANTING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CCM 104",
+  "title": "INTRODUCTION TO DISCIPLESHIP",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CGS 102",
+  "title": "USE OF ENGLISH II",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 119",
+  "title": "UNDERSTADING THE MINISTRY & SPIRITUAL GIFT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CCM 106",
+  "title": "INTER-CULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CCM 108",
+  "title": "STRATEGY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GMC 108",
+  "title": "ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "PAM 109",
+  "title": "PRACTICAL",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GNS 201",
+  "title": "RCCG POLITY AND LITURGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GNS 205",
+  "title": "THEOLOGY OF FAITH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BSM 201",
+  "title": "CHRISTIAN COUNSELING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BSM 203",
+  "title": "INTRODUCTION TO BIBLE SURVEY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CCM 201",
+  "title": "RURAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CCM 203",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CCM 205",
+  "title": "PRINCIPLE OF MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GMC 201",
+  "title": "YOUTH MINISTRY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GNS 202",
+  "title": "APPLIED APPROPRIATE TECHNOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GMC 202",
+  "title": "CHILDREN EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CCM 212",
+  "title": "CHURCH ADMINISTRATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CCM 214",
+  "title": "HISTORY OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CCM 216",
+  "title": "AGRIC IN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GMC 204",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BSM 202",
+  "title": "PASTORAL THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "CERT",
+  "track": "GEN",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GMC 206",
+  "title": "INTRODUCTION TO COMPTER",
+  "units": 1,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 101",
+  "title": "INTRO TO HISTORY OF ISRAEL & ARCHAEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 103",
+  "title": "INTRO TO THE PENTATEUCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 105",
+  "title": "GREEK GRAMMAR",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 107",
+  "title": "AFRICAN TRADITIONAL RELIGION I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 109",
+  "title": "COMPARATIVE RELIGION I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 111",
+  "title": "INTRODUCTION TO CHURCH ADMIN",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 101",
+  "title": "USE OF ENGLISH I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 103",
+  "title": "INTRO TO PHILOSOPHY & LOGIC",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 107",
+  "title": "SCIENCE, TECH & HUMANKIND",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 109",
+  "title": "A STUDY IN LEADERSHIP I",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GNS 105",
+  "title": "SPIRITUALITY AND PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BAM 101",
+  "title": "INTRODUCTORY MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "BAM 103",
+  "title": "LIFE ON THE MISSIONS FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 105",
+  "title": "AFRICAN TRADITION RELIGIONS 1",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GTS 101",
+  "title": "USE OF ENGLISH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 109",
+  "title": "THE SYNOPTIC GOSPELS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 111",
+  "title": "COMMUNICATION IN ENGLISH I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 113",
+  "title": "NIGERIA PEOPLE AND CULTURE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-BAM 101",
+  "title": "INTRODUCTORY MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-BAM 103",
+  "title": "MISSIONS FINANCE & MANAGEMENT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-GNS 105",
+  "title": "SPIRITUALITY AND PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 103",
+  "title": "INTRO TO THE PENTATEUCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 111",
+  "title": "INTRODUCTION TO CHURCH ADMINISTRATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 102",
+  "title": "INTRODUCTION TO THE SYNOPTIC GOSPEL",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 104",
+  "title": "INTRODUCTION TO RELIGION, TEXT & ID",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 108",
+  "title": "THE MESSIANIC CONCEPT IN THE NT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 110",
+  "title": "RELIGIONS IN AFRICA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 112",
+  "title": "COMPARATIVE CHURCH ADMIN IN NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GST 102",
+  "title": "USE OF ENGLISH II",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GST 104",
+  "title": "REPRODUCTIVE HEALTH STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GST 110",
+  "title": "A STUDY IN LEADERSHIP II",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 118",
+  "title": "INTRODUCTION TO LEGAL STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 114",
+  "title": "LANGUAGE ACQUISITION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BAM 104",
+  "title": "MISSIONS FINANCE & MGT.",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BMU 112",
+  "title": "INTRODUCTION TO CHURCH MUSIC",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "BAM 102",
+  "title": "LIFE ON THE MISSION FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GNS 104",
+  "title": "SPIRITUALITY AND PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 106",
+  "title": "PAULINE EPISTLES",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-BAM 102",
+  "title": "LIFE ON THE MISSIONS FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-BMU 112",
+  "title": "INTRODUCTION TO CHURCH MUSIC",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-GNS 114",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 104",
+  "title": "INTRODUCTION TO RELIGIONS, TEXTS AND IDEAS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 112",
+  "title": "COMPARATIVE CHURCH ADMINISTRATION IN NIGERIA",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 114",
+  "title": "RELIGION AND HUMAN VALUES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 201",
+  "title": "HISTORICAL & POETIC BOOKS OF THE OT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 203",
+  "title": "GREEK GRAMMAR AND SYNTAX",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 205",
+  "title": "SOTERIOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 207",
+  "title": "INTRODUCTION TO PENTECOSTALISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 209",
+  "title": "AFRICAN TRADITIONAL RELIGION 2",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 211",
+  "title": "RCCG IN THE CONTEPORARY NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 217",
+  "title": "POWER AND POLITICS IN NIGERIA",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GST 201",
+  "title": "ENTERPRENEURIAL SKILL DEVELOPMENT 1 [THEORY]",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GST 209",
+  "title": "A STUDY IN LEADERSHIP 3",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BAM 203",
+  "title": "CULTURAL ANTHROPOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BAM 201",
+  "title": "MISSIONS IN THE DIASPORA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "ENT 211",
+  "title": "ENTREPRENEURIAL INNOVATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 205",
+  "title": "INTRODUCTION TO CULTURAL ANTHROPOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 213",
+  "title": "INTRODUCTION TO PEACE STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "GST 211",
+  "title": "COMMUNICATION IN ENGLISH 2",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "FAC 201",
+  "title": "APPLICATION OF COMPUTER IN ARTS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 217",
+  "title": "POWER & POLITICS IN THE CHURCH",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 219",
+  "title": "RCCG IN THE CONTEMPORARY NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-FIC 201",
+  "title": "WORLD VIEW AND COMTEMPORARY CHURCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GNS 208",
+  "title": "RCCG LITURGY AND POLITY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 202",
+  "title": "THEOLOGY OF THE SYNOPTIC GOSPELS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 204",
+  "title": "CHRISTIAN ETHICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 206",
+  "title": "THE LIFE AND TEACHINGS OF JESUS CHRIST",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 212",
+  "title": "INTRODUCTION TO ISLAM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 256",
+  "title": "WORLD RELIGIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 218",
+  "title": "COMMUNICATION IN CHURCH ADMINISTRATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GST 202",
+  "title": "ENTERPRENEURIAL SKILL DEVELOPMENT 2 [PRACTICAL]",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GST 210",
+  "title": "A STUDY IN LEADERSHIP 4",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 208",
+  "title": "CULTURAL ANTHROPOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 204",
+  "title": "RURAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 206",
+  "title": "CONTEXTUALIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 210",
+  "title": "CHARACTER FORMATION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 202",
+  "title": "URBAN/RURAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 208",
+  "title": "INTRODUCTION TO THE GOSPELS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "FAC 202",
+  "title": "THE ARTS AND OTHER DISCIPLINES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GST 212",
+  "title": "PHILOSOPHY, ENVIRONMENT AND SUSTAINABLE DEVELOPMENT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRC 206",
+  "title": "THE LIFE AND TEACHING OF JESUS CHRIST",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GRC 222",
+  "title": "HISTORY OF DENOMINATIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 301",
+  "title": "STUDIES IN BIBLICAL APOCALYPTIC LIT. 1: DANIEL",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 303",
+  "title": "HEBREW GRAMMAR",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 305",
+  "title": "HISTORY OF CHRISTIAN CHURCH: APOSTOLIC ERA TO REFORM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 307",
+  "title": "MIRACLES AND PARABLES OF JESUS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 309",
+  "title": "SYSTEMATIC THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 321",
+  "title": "THEORIES OF CONFLICT RESOLUTION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 323",
+  "title": "PUBLIC EVANELISM & MEDIA/ ICT IN CHRISTIAN MINISTRY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 325",
+  "title": "RESEARCH METHODS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GST 309",
+  "title": "A STUDY IN LEADERSHIP 5",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "BAM 301",
+  "title": "CHURCH PLANTING AND CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GNS 315",
+  "title": "MINISTERIAL ETHICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GNS 307",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "BAM 302",
+  "title": "TENT MAKING IN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 302",
+  "title": "STUDIES IN BIBLICAL APOCALYPTIC LIT. 2: REVELATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 304",
+  "title": "HEBREW SYNTAX",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 308",
+  "title": "HERMENUETICS AND EXEGESIS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 310",
+  "title": "PENTECOSTALISM & CHARISMATIC STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 312",
+  "title": "HOMILETICS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 318",
+  "title": "CHRISTIANITY AND SOCIAL WORKS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 322",
+  "title": "ISLAM 2",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GST 310",
+  "title": "A STUDY IN LEADERSHIP 6",
+  "units": 1,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 306",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "BAM 304",
+  "title": "STRATEGIES OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GNS 308",
+  "title": "RCCG LITURGY AND POLICY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "GMC 300",
+  "title": "PRACTICAL ATTACHMENT",
+  "units": 4,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 401",
+  "title": "THE MAJOR PROPHETS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 403",
+  "title": "THE ACTS OF THE APOSTLES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 407",
+  "title": "WOMEN AND CONFLICT IN THE BIBLE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 409",
+  "title": "LANGUAGE & LITEATURE OF THE OT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 411",
+  "title": "INTERPERSONAL COMMUNICATION AND CONFLICT MANAGEMENT IN CHRISTIAN PERSPECTIVES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 415",
+  "title": "ECCLESIOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 417",
+  "title": "THE CHAPLAINCY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "GNS 405",
+  "title": "BASIC HEALTH SCIENCE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 401",
+  "title": "MISSIONS RESEARCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 405",
+  "title": "SERVING GOD IN DIFFICULT FIELDS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 411",
+  "title": "CHURCH MUSIC",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 407",
+  "title": "CHRISTIAN COUNSELLING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 408",
+  "title": "INTERNATIONAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 402",
+  "title": "THE MINOR PROPHETS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 404",
+  "title": "PAULINE EPISTLES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 416",
+  "title": "NEW TESTAMENT THEOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 498",
+  "title": "LONG ESSAY {PROJECT}",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 406",
+  "title": "INTER-CULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "BMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 404",
+  "title": "NETWORKING EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 103",
+  "title": "INTRODUCTION TO PENTATEUCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 105",
+  "title": "INTRODUCTION TO AFRICAN TRADITIONAL RELIGION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-FIC 101",
+  "title": "FOUNDATIONAL TRUTHS I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 111",
+  "title": "INTRODUCTION TO CHURCH ADMINISTRATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-BAM 101",
+  "title": "INTRODUCTORY MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-GST 107",
+  "title": "SCIENCE TECHNOLOGY AND HEALTH STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 101",
+  "title": "SOURCES OF CHRISTIANITY",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 111",
+  "title": "COMMUNICATION IN ENGLISH I",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 107",
+  "title": "HEBREW GRAMMAR AND SYNTAX",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RUN-CRS 109",
+  "title": "THE SYNOPTIC GOSPEL",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "CRS 103",
+  "title": "ENTREPRENEURSHIP IN CRS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "GST 113",
+  "title": "NIGERIA PEOPLE AND CULTURES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-GNS 105",
+  "title": "SPIRITUAL AND PERSONAL EDIFICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "FIRST",
+  "code": "RCM-BAM 103",
+  "title": "MISSIONS FINANCE AND MANAGEMENT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 104",
+  "title": "INTRODUCTION TO RELIGIONS, TEXTS AND IDEAS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-BAM 102",
+  "title": "LIFE ON THE MISSION FIELD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "PHL 110",
+  "title": "PHILOSOPHY AND SOCIETY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-GNS 114",
+  "title": "LANGUAGE ACQUISITION SKILLS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 108",
+  "title": "GREEK GRAMMAR AND SYNTAX",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-BMU 112",
+  "title": "INTRODUCTION TO CHURCH MUSIC",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 112",
+  "title": "COMPARATIVE CHURCH ADMINISTRATION IN NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 110",
+  "title": "RELIGIONS IN AFRICA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "CRS 106",
+  "title": "PAULINE EPISTLES",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-FIC 102",
+  "title": "CHRISTIAN SPIRITUAL FORMATION AND DISCIPLESHIP",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RUN-CRS 114",
+  "title": "RELIGION AND HUMAN VALUES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "RCM-GNS 118",
+  "title": "INTRODUCTION TO LEGAL STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 100,
+  "semester": "SECOND",
+  "code": "GST 114",
+  "title": "COMMUNICATION IN ENGLISH II",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 201",
+  "title": "HERMENEUTICS AND EXEGESIS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-FIC 201",
+  "title": "CHRISTIAN WORLDVIEW AND CONTEMPORARY CULTURE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 219",
+  "title": "RCCG IN THE CONTEMPORARY NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 203",
+  "title": "EARLY CHURCH HISTORY UP TO 451AD",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 217",
+  "title": "POWER AND POLITICS IN THE CHURCH",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 205",
+  "title": "INTRODUCTION TO CULTURAL ANTHROPOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "BAM 201",
+  "title": "MISSIONS IN THE DIASPORAS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "RUN-CRS 213",
+  "title": "INTRODUCTION TO PEACE STUDIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "ENT 211",
+  "title": "ENTREPRENEUSHIP & INNOVATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "FAC 201",
+  "title": "DIGITAL HUMANITIES: APPLICATION OF COMPUTER TO THE ARTS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "FIRST",
+  "code": "CRS 207",
+  "title": "THE PASTORAL EPISTLES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 202",
+  "title": "URBAN AND RURAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "PHL 218",
+  "title": "PHILOSOPHY OF RELIGION 1",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "RCM-BAM 212",
+  "title": "FRENCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "RUN-FIC 202",
+  "title": "PRINCIPLES AND FUNDAMENTALS OF CHRISTIAN PERSONALITY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 208",
+  "title": "INTRODUCTION TO THE GOSPELS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "BAM 206",
+  "title": "CONTEXTUALIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 206",
+  "title": "HISTORY OF ISRAEL",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 202",
+  "title": "THE BOOK OF GENESIS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "RCM-BAM 210",
+  "title": "PRINCIPLES OF MISSIONS MOBILIZATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "GST 212",
+  "title": "INTRO TO PHILOSOPHY, LOGIC AND HUMAN EXISTENCE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "FAC 202",
+  "title": "THE ARTS AND OTHER DISCIPLINES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 204",
+  "title": "CHRISTIAN ETHICS AND CONTEMPORARY ISSUES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 200,
+  "semester": "SECOND",
+  "code": "CRS 218",
+  "title": "COMMUNICATION IN CHURCH ADMINSTRATION",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "RUN-CRS 319",
+  "title": "YOUTH MINISTRY & EMPOWERMENT",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "RUN-CRS 315",
+  "title": "CLINICAL THEOLOGY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 303",
+  "title": "HISTORY OF THE REFORMATION",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "RCM-BAM 301",
+  "title": "CHURCH PLANTING AND CHURCH GROWTH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 309",
+  "title": "THE GOSPEL OF SAINT MARK",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 305",
+  "title": "HISTORY OF CHRISTIAN CHURCH: APOSTOLIC ERA TO REFORM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "CRS 307",
+  "title": "SOTERIOLOGY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "RUN-CRS 311",
+  "title": "SOCIOLOGY OF RELIGION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GST 311",
+  "title": "PEACE AND CONFLICT",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "FAC 301",
+  "title": "RESEARCH METHODOLOGY IN ARTS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "GNS 307",
+  "title": "SPIRITUAL WARFARE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "FIRST",
+  "code": "RUN-FIC 301",
+  "title": "CHRISTIANITY AND SOCIAL JUSTICE",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 310",
+  "title": "PENTECOSTALISM AND CHARISMATIC STUDIES IN NIGERIA",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "RCM-BAM 302",
+  "title": "TENT MAKING IN MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 306",
+  "title": "PROPHETS IN ANCIENT ISRAEL",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 308",
+  "title": "THE GOSPEL OF ST. MATTHEW",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "FAC 302",
+  "title": "THEORIES IN THE HUMANITIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "RUN-FIC 302",
+  "title": "SPECIAL TOPICS ON FAMILY AND RELATIONSHIP II",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "PHL 314",
+  "title": "SOCIAL & POLITICAL PHILOSOPHY IN AFRICAN DIASPORA",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "CRS 318",
+  "title": "CHRISTIANITY AND SOCIAL WORKS",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "RCM-BAM 304",
+  "title": "STRATEGIES OF MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 300,
+  "semester": "SECOND",
+  "code": "ENT 312",
+  "title": "VENTURE CREATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "MAS 401",
+  "title": "INTRODUCTION TO MISSIONS SECURITY",
+  "units": 2,
+  "isCore": false
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 405",
+  "title": "SERVING GOD IN DIFFICULT FIELDS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 409",
+  "title": "HEBREW EXEGESIS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 401",
+  "title": "MISSIONS RESEARCH",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 403",
+  "title": "THE SYNOPTIC GOSPELS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "RUN-FIC 401",
+  "title": "FAITH, WORK, AND VOCATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 405",
+  "title": "THE GOSPEL OF ST. JOHN",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 417",
+  "title": "THE CHAPLAINCY",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "CRS 401",
+  "title": "THE UNITY OF THE OLD AND NEW TESTAMENTS",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "FIRST",
+  "code": "BAM 407",
+  "title": "CHRISTIAN COUNSELLING",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "RUN-FIC 402",
+  "title": "CAREER CONCEPTS AND PROFESSIONAL DEVELOPMENT STRATEGIES",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 402",
+  "title": "THE MINOR PROPHETS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 408",
+  "title": "INTERNATIONAL MISSIONS",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 412",
+  "title": "CHURCH MUSIC",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 404",
+  "title": "NETWORKING EVANGELISM",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 404",
+  "title": "PAULINE EPISTLES",
+  "units": 3,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "BAM 406",
+  "title": "INTERCULTURAL COMMUNICATION",
+  "units": 2,
+  "isCore": true
+ },
+ {
+  "programmeCode": "BA",
+  "track": "CCMAS",
+  "level": 400,
+  "semester": "SECOND",
+  "code": "CRS 406",
+  "title": "NIGERIAN CHURCH HISTORY (1864-1960)",
+  "units": 3,
+  "isCore": true
+ }
+]

@@ -1,0 +1,330 @@
+// Campus Hub — Results Portal
+// Multi-tenant schema: EVERY domain table carries institutionId.
+// Tenant isolation is enforced in src/lib/tenant.ts — all app queries
+// must go through the scoped client, never the raw prisma client.
+// SQLite for dev/demo; switch provider to postgresql for production.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Institution {
+  id         String  @id @default(cuid())
+  name       String
+  code       String  @unique
+  motto      String?
+  address    String?
+  brandColor String  @default("#1d4ed8")
+  logoUrl    String?
+
+  users        User[]
+  programmes   Programme[]
+  sessions     AcademicSession[]
+  courses      Course[]
+  students     Student[]
+  enrollments  Enrollment[]
+  timetables   Timetable[]
+  payments     Payment[]
+  libraryItems LibraryItem[]
+  suggestions  ReadingSuggestion[]
+  alerts       Alert[]
+  quizzes      Quiz[]
+  certificates Certificate[]
+  progressions ProgressionLog[]
+}
+
+// role: ADMIN | STAFF | STUDENT
+model User {
+  id            String   @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  role          String
+  name          String
+  email         String
+  passwordHash  String
+  studentId     String?  @unique
+  student       Student? @relation(fields: [studentId], references: [id])
+  createdAt     DateTime @default(now())
+
+  alerts Alert[]
+
+  @@unique([institutionId, email])
+  @@index([institutionId])
+}
+
+model Programme {
+  id            String @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  name          String
+  code          String
+  durationYears Int    @default(4)
+  degreeAwarded String @default("B.Sc.")
+  // Graduation requirements (automation engine reads these)
+  minCreditsForGraduation Int   @default(120)
+  minCGPA                 Float @default(1.5)
+
+  courses     Course[]
+  students    Student[]
+  timetables  Timetable[]
+  suggestions ReadingSuggestion[]
+
+  @@unique([institutionId, code])
+  @@index([institutionId])
+}
+
+model AcademicSession {
+  id            String  @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  name          String // e.g. "2025/2026"
+  isCurrent     Boolean @default(false)
+
+  enrollments  Enrollment[]
+  timetables   Timetable[]
+  progressions ProgressionLog[]
+
+  @@unique([institutionId, name])
+  @@index([institutionId])
+}
+
+// semester: FIRST | SECOND
+model Course {
+  id            String  @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  programmeId   String
+  programme     Programme @relation(fields: [programmeId], references: [id])
+  code          String
+  title         String
+  creditUnits   Int
+  level         Int // 100, 200, ... (700/800 for PGD)
+  semester      String
+  isCore        Boolean @default(true) // core (Compulsory) courses must be passed to graduate
+  // Dual-award curricula run parallel tracks (e.g. PGD: RUN + RCM;
+  // B.A: BMAS + CCMAS). Codes may repeat across programmes and tracks.
+  track         String  @default("GEN")
+  lecturerName  String?
+
+  enrollments Enrollment[]
+
+  @@unique([institutionId, programmeId, track, code])
+  @@index([institutionId, programmeId, level, semester])
+}
+
+// status: ADMITTED | ACTIVE | PROBATION | GRADUATED | CERTIFIED | WITHDRAWN
+model Student {
+  id            String @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  programmeId   String
+  programme     Programme @relation(fields: [programmeId], references: [id])
+  matricNo      String
+  name          String
+  gender        String?
+  level         Int    @default(100)
+  status        String @default("ADMITTED")
+  admissionYear Int?
+  cgpa          Float? // cached; recomputed by the automation engine
+
+  user         User?
+  enrollments  Enrollment[]
+  payments     Payment[]
+  certificates Certificate[]
+  progressions ProgressionLog[]
+  quizAttempts QuizAttempt[]
+
+  @@unique([institutionId, matricNo])
+  @@index([institutionId, programmeId, level])
+}
+
+// One row per student/course/session. Scores live here.
+model Enrollment {
+  id            String @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  studentId     String
+  student       Student @relation(fields: [studentId], references: [id])
+  courseId      String
+  course        Course @relation(fields: [courseId], references: [id])
+  sessionId     String
+  session       AcademicSession @relation(fields: [sessionId], references: [id])
+  semester      String
+
+  ca         Float?
+  exam       Float?
+  total      Float?
+  grade      String? // A B C D E F
+  gradePoint Float?
+  submittedBy String? // lecturer name that submitted the score
+  submittedAt DateTime?
+
+  @@unique([studentId, courseId, sessionId])
+  @@index([institutionId, courseId, sessionId, semester])
+}
+
+model Timetable {
+  id             String @id @default(cuid())
+  institutionId  String
+  institution    Institution @relation(fields: [institutionId], references: [id])
+  programmeId    String
+  programme      Programme @relation(fields: [programmeId], references: [id])
+  sessionId      String
+  session        AcademicSession @relation(fields: [sessionId], references: [id])
+  level          Int
+  semester       String
+  name           String
+  sourceFileName String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  entries TimetableEntry[]
+
+  @@unique([institutionId, programmeId, sessionId, level, semester, name])
+  @@index([institutionId])
+}
+
+model TimetableEntry {
+  id           String @id @default(cuid())
+  timetableId  String
+  timetable    Timetable @relation(fields: [timetableId], references: [id], onDelete: Cascade)
+  day          String
+  startTime    String?
+  endTime      String?
+  courseCode   String
+  courseTitle  String?
+  lecturerName String?
+  venue        String?
+
+  @@index([timetableId])
+}
+
+model Payment {
+  id            String   @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  studentId     String
+  student       Student @relation(fields: [studentId], references: [id])
+  receiptNo     String   @unique
+  purpose       String
+  amount        Float
+  method        String   @default("ONLINE")
+  reference     String?
+  paidAt        DateTime @default(now())
+
+  @@index([institutionId, studentId])
+}
+
+// type: PDF | LINK
+model LibraryItem {
+  id            String  @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  type          String
+  title         String
+  author        String?
+  url           String // external link or /uploads path for PDFs
+  programmeId   String?
+  level         Int?
+  createdAt     DateTime @default(now())
+
+  suggestions ReadingSuggestion[]
+
+  @@index([institutionId])
+}
+
+model ReadingSuggestion {
+  id            String @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  programmeId   String
+  programme     Programme @relation(fields: [programmeId], references: [id])
+  level         Int
+  weekLabel     String // e.g. "2026-W28"
+  note          String?
+  libraryItemId String
+  libraryItem   LibraryItem @relation(fields: [libraryItemId], references: [id])
+
+  @@index([institutionId, programmeId, level, weekLabel])
+}
+
+// School Alert. type: SECURITY | MEDICAL | FIRE | INFO ; status: OPEN | RESOLVED
+model Alert {
+  id            String   @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  type          String
+  title         String
+  message       String
+  location      String?
+  status        String   @default("OPEN")
+  createdById   String
+  createdBy     User     @relation(fields: [createdById], references: [id])
+  createdAt     DateTime @default(now())
+  resolvedAt    DateTime?
+
+  @@index([institutionId, status])
+}
+
+model Quiz {
+  id            String @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  title         String
+  programmeId   String?
+  level         Int?
+  questionsJson String // JSON: [{q, options[], answerIndex}]
+
+  attempts QuizAttempt[]
+
+  @@index([institutionId])
+}
+
+model QuizAttempt {
+  id        String   @id @default(cuid())
+  quizId    String
+  quiz      Quiz     @relation(fields: [quizId], references: [id])
+  studentId String
+  student   Student  @relation(fields: [studentId], references: [id])
+  score     Int
+  total     Int
+  takenAt   DateTime @default(now())
+
+  @@index([quizId, studentId])
+}
+
+// type: TRANSCRIPT | CERTIFICATE
+model Certificate {
+  id            String   @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  studentId     String
+  student       Student @relation(fields: [studentId], references: [id])
+  type          String
+  serialNo      String   @unique
+  classOfDegree String?
+  issuedAt      DateTime @default(now())
+
+  @@index([institutionId, studentId])
+}
+
+// Automation audit trail. action: PROMOTED | PROBATION | GRADUATED | CERTIFIED
+model ProgressionLog {
+  id            String   @id @default(cuid())
+  institutionId String
+  institution   Institution @relation(fields: [institutionId], references: [id])
+  studentId     String
+  student       Student @relation(fields: [studentId], references: [id])
+  sessionId     String?
+  session       AcademicSession? @relation(fields: [sessionId], references: [id])
+  action        String
+  details       String?
+  createdAt     DateTime @default(now())
+
+  @@index([institutionId, studentId])
+}
